@@ -1,0 +1,37 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1045 &1
+EditorBuildSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Scenes:
+  - enabled: 1
+    path: Assets/Scenes/MainMenu.unity
+    guid: 05924f898672f13478110825b0b89b61
+  - enabled: 1
+    path: Assets/Scenes/Cutscene.unity
+    guid: f62c15542cf53cc49ac97b64754a605a
+  - enabled: 1
+    path: Assets/Scenes/BarrancoScene.unity
+    guid: 436f155f33d00be4ebe20b3a70fe0754
+  - enabled: 1
+    path: Assets/Scenes/SunsetScene.unity
+    guid: 374f9f7024960594cac3da527d51e251
+  - enabled: 1
+    path: Assets/Scenes/SunsetSceneAfter.unity
+    guid: 6636b12c2bd7fce4ca015fcba9bb3cfa
+  - enabled: 1
+    path: Assets/Scenes/Laboratory.unity
+    guid: 2bc8cf218e22ae94b8caa13ecb4e0de4
+  - enabled: 1
+    path: Assets/Scenes/LaboratoryAfter.unity
+    guid: ba017a5017f0c9048898719e71364b26
+  - enabled: 1
+    path: Assets/Scenes/CaveScene.unity
+    guid: 7dbbc84431a73d349a0a2847d44168db
+  - enabled: 1
+    path: Assets/Scenes/TrainingRoom.unity
+    guid: a0275b549be38e143b461000c18f8d7c
+  m_configObjects:
+    com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 2bcd2660ca9b64942af0de543d8d7100, type: 3}
+  m_UseUCBPForAssetBundles: 0

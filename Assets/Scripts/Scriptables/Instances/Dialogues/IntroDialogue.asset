@@ -1,0 +1,115 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6a0b7da7968c1d84aa2d5d05f7cba7f8, type: 3}
+  m_Name: IntroDialogue
+  m_EditorClassIdentifier: 
+  lines:
+  - text: '* phone ringing *'
+    speaker: {fileID: 11400000, guid: 52ab7db5b55a0b1408a4c546689b9c8a, type: 2}
+    speakerSide: 0
+    displayDuration: 0
+  - text: ... ... ...
+    speaker: {fileID: 11400000, guid: 18fd74d3bf688cc44878ba52e62ad461, type: 2}
+    speakerSide: 1
+    displayDuration: 0
+  - text: Hello?
+    speaker: {fileID: 11400000, guid: 18fd74d3bf688cc44878ba52e62ad461, type: 2}
+    speakerSide: 1
+    displayDuration: 0
+  - text: Yes, Jeremy?
+    speaker: {fileID: 11400000, guid: 52ab7db5b55a0b1408a4c546689b9c8a, type: 2}
+    speakerSide: 0
+    displayDuration: 0
+  - text: Oh, thank God! You're alive!
+    speaker: {fileID: 11400000, guid: 18fd74d3bf688cc44878ba52e62ad461, type: 2}
+    speakerSide: 1
+    displayDuration: 0
+  - text: Like... what were you thinking!?
+    speaker: {fileID: 11400000, guid: 18fd74d3bf688cc44878ba52e62ad461, type: 2}
+    speakerSide: 1
+    displayDuration: 0
+  - text: What...? What do you mean?
+    speaker: {fileID: 11400000, guid: 52ab7db5b55a0b1408a4c546689b9c8a, type: 2}
+    speakerSide: 0
+    displayDuration: 0
+  - text: The experiment! I knew about it from the news!
+    speaker: {fileID: 11400000, guid: 18fd74d3bf688cc44878ba52e62ad461, type: 2}
+    speakerSide: 1
+    displayDuration: 0
+  - text: 'Why didn''t you tell m-
+
+      I- I mean.. why didn''t you at least post
+      something about it?'
+    speaker: {fileID: 11400000, guid: 18fd74d3bf688cc44878ba52e62ad461, type: 2}
+    speakerSide: 1
+    displayDuration: 0
+  - text: I was worried about you...
+    speaker: {fileID: 11400000, guid: 18fd74d3bf688cc44878ba52e62ad461, type: 2}
+    speakerSide: 1
+    displayDuration: 0
+  - text: Right...
+    speaker: {fileID: 11400000, guid: 52ab7db5b55a0b1408a4c546689b9c8a, type: 2}
+    speakerSide: 0
+    displayDuration: 0
+  - text: Is that why you called me so much?
+    speaker: {fileID: 11400000, guid: 52ab7db5b55a0b1408a4c546689b9c8a, type: 2}
+    speakerSide: 0
+    displayDuration: 0
+  - text: Well.. yeah, I mean...
+    speaker: {fileID: 11400000, guid: 18fd74d3bf688cc44878ba52e62ad461, type: 2}
+    speakerSide: 1
+    displayDuration: 0
+  - text: Yes. I'm alive, and I have new responsibilities now, which I need to get
+      to right away.
+    speaker: {fileID: 11400000, guid: 52ab7db5b55a0b1408a4c546689b9c8a, type: 2}
+    speakerSide: 0
+    displayDuration: 0
+  - text: Oh...! Yeah, of course. I didn't want to disrupt you.
+    speaker: {fileID: 11400000, guid: 18fd74d3bf688cc44878ba52e62ad461, type: 2}
+    speakerSide: 1
+    displayDuration: 0
+  - text: If that's all, I'm going to hung up now.
+    speaker: {fileID: 11400000, guid: 52ab7db5b55a0b1408a4c546689b9c8a, type: 2}
+    speakerSide: 0
+    displayDuration: 0
+  - text: Yeah yeah... sorry for the inconvenience...
+    speaker: {fileID: 11400000, guid: 18fd74d3bf688cc44878ba52e62ad461, type: 2}
+    speakerSide: 1
+    displayDuration: 0
+  - text: And... ... ...
+    speaker: {fileID: 11400000, guid: 18fd74d3bf688cc44878ba52e62ad461, type: 2}
+    speakerSide: 1
+    displayDuration: 0
+  - text: ...?
+    speaker: {fileID: 11400000, guid: 52ab7db5b55a0b1408a4c546689b9c8a, type: 2}
+    speakerSide: 0
+    displayDuration: 0
+  - text: And sorry for everything...
+    speaker: {fileID: 11400000, guid: 18fd74d3bf688cc44878ba52e62ad461, type: 2}
+    speakerSide: 1
+    displayDuration: 0
+  - text: ... ...ok
+    speaker: {fileID: 11400000, guid: 52ab7db5b55a0b1408a4c546689b9c8a, type: 2}
+    speakerSide: 0
+    displayDuration: 0
+  - text: ... yeah
+    speaker: {fileID: 11400000, guid: 18fd74d3bf688cc44878ba52e62ad461, type: 2}
+    speakerSide: 1
+    displayDuration: 0
+  - text: Bye, Jeremy.
+    speaker: {fileID: 11400000, guid: 52ab7db5b55a0b1408a4c546689b9c8a, type: 2}
+    speakerSide: 1
+    displayDuration: 0
+  - text: '* click *'
+    speaker: {fileID: 11400000, guid: 52ab7db5b55a0b1408a4c546689b9c8a, type: 2}
+    speakerSide: 0
+    displayDuration: 0

@@ -1,0 +1,43 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6a0b7da7968c1d84aa2d5d05f7cba7f8, type: 3}
+  m_Name: TallScientistDialogue
+  m_EditorClassIdentifier: 
+  lines:
+  - text: How can you even fight while listening to music?
+    speaker: {fileID: 11400000, guid: e76dfacb5ab502c49b186ffdc95acce3, type: 2}
+    speakerSide: 1
+    displayDuration: 0
+  - text: It allows me concentrate more.
+    speaker: {fileID: 11400000, guid: 9a17f7fc97266cf4fad610417b816b32, type: 2}
+    speakerSide: 0
+    displayDuration: 0
+  - text: That is a little unprofessional if you ask me.
+    speaker: {fileID: 11400000, guid: e76dfacb5ab502c49b186ffdc95acce3, type: 2}
+    speakerSide: 1
+    displayDuration: 0
+  - text: I don't think there's a "professional" way to fight monsters, you know?
+    speaker: {fileID: 11400000, guid: 9a17f7fc97266cf4fad610417b816b32, type: 2}
+    speakerSide: 0
+    displayDuration: 0
+  - text: You wouldn't be able to understand my strenghts since you stay here 24/7...
+    speaker: {fileID: 11400000, guid: 9a17f7fc97266cf4fad610417b816b32, type: 2}
+    speakerSide: 0
+    displayDuration: 0
+  - text: My intellect is my greatest strenght!
+    speaker: {fileID: 11400000, guid: e76dfacb5ab502c49b186ffdc95acce3, type: 2}
+    speakerSide: 1
+    displayDuration: 0
+  - text: Yet you lack the wisdom to be respectful towards others.
+    speaker: {fileID: 11400000, guid: 9a17f7fc97266cf4fad610417b816b32, type: 2}
+    speakerSide: 0
+    displayDuration: 0

@@ -1,0 +1,264 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" editor-extension-mode="False">
+    <Style src="project://database/Assets/UI/Inventory.uss?fileID=7433441132597879392&amp;guid=3aab513c5595cc24e817d403a1090060&amp;type=3#Inventory" />
+    <ui:VisualElement name="full-screen" style="flex-grow: 1; display: flex;">
+        <ui:VisualElement name="inventory-container" class="inventory-container" style="flex-grow: 1;">
+            <ui:VisualElement name="inventory-header" class="inventory-header" style="flex-grow: 1;">
+                <ui:VisualElement name="left-header" class="header-element" style="flex-grow: 1;">
+                    <ui:Label text="Use" name="use-label" />
+                    <ui:Label text="Sell" name="sell-label" />
+                </ui:VisualElement>
+                <ui:VisualElement name="right-header" class="header-element" style="flex-grow: 1; justify-content: flex-end;">
+                    <ui:Label text="Return" name="cancel-label" style="color: rgb(255, 148, 148);" />
+                </ui:VisualElement>
+            </ui:VisualElement>
+            <ui:VisualElement name="non-key-items" style="flex-grow: 1;">
+                <ui:VisualElement name="items-container" class="items-container">
+                    <ui:VisualElement name="item-selector" class="item-selector" style="max-height: none; -unity-text-outline-color: rgba(0, 0, 0, 0.5); -unity-text-outline-width: 11px;" />
+                </ui:VisualElement>
+                <ui:VisualElement name="equiped-items" class="equiped-items" style="flex-grow: 1;">
+                    <ui:VisualElement name="weapon-power" class="item-visualizer" style="flex-grow: 1;">
+                        <ui:VisualElement name="item-icon-container" class="item-icon-container" style="flex-grow: 1;">
+                            <ui:VisualElement name="item-icon" class="item-icon" style="flex-grow: 1; background-image: url(&quot;project://database/Assets/Sprites/ItemSprites/SpriteSheets/%231%20-%20Transparent%20Icons.png?fileID=-7296337056529428220&amp;guid=d39300c9a63fa354e9440b1b7519d477&amp;type=3#1 - Transparent Icons_77&quot;);" />
+                            <ui:Label text="+0" name="equiped-value" class="equiped-value" />
+                        </ui:VisualElement>
+                        <ui:Label text="DMG" name="item-name" class="item-name" style="bottom: 8px;" />
+                    </ui:VisualElement>
+                    <ui:VisualElement name="armor-power" class="item-visualizer" style="flex-grow: 1;">
+                        <ui:VisualElement name="item-icon-container" class="item-icon-container" style="flex-grow: 1;">
+                            <ui:VisualElement name="item-icon" class="item-icon" style="flex-grow: 1; background-image: url(&quot;project://database/Assets/Sprites/ItemSprites/SpriteSheets/%231%20-%20Transparent%20Icons.png?fileID=5555359082901882236&amp;guid=d39300c9a63fa354e9440b1b7519d477&amp;type=3#1 - Transparent Icons_109&quot;);" />
+                            <ui:Label text="+0" name="equiped-value" class="equiped-value" />
+                        </ui:VisualElement>
+                        <ui:Label text="DEF" name="item-name" class="item-name" style="bottom: 8px;" />
+                    </ui:VisualElement>
+                </ui:VisualElement>
+            </ui:VisualElement>
+            <ui:VisualElement name="key-items-container" class="key-items-container" style="flex-grow: 1;">
+                <ui:VisualElement name="coin-item-visualizer" class="item-visualizer" style="flex-grow: 1; margin-bottom: 0;">
+                    <ui:VisualElement name="coin-visualizer-container" class="item-icon-container" style="flex-grow: 1;">
+                        <ui:VisualElement name="item-icon" class="item-icon" style="flex-grow: 1; background-image: url(&quot;project://database/Assets/Sprites/ItemSprites/SpriteSheets/%231%20-%20Transparent%20Icons.png?fileID=-3943828925128700860&amp;guid=d39300c9a63fa354e9440b1b7519d477&amp;type=3#1 - Transparent Icons_188&quot;);" />
+                        <ui:Label text="0" name="coin-quantity" class="item-quantity" style="top: 20px; right: 0; font-size: 22px; -unity-text-outline-width: 0.5px; -unity-font-definition: url(&quot;project://database/Library/unity%20default%20resources?fileID=10102&amp;guid=0000000000000000e000000000000000&amp;type=0#LegacyRuntime&quot;);" />
+                    </ui:VisualElement>
+                </ui:VisualElement>
+            </ui:VisualElement>
+            <ui:VisualElement name="inventory-dimmer" class="dimmer" style="display: none;" />
+        </ui:VisualElement>
+        <ui:VisualElement name="store-container" class="store-container" style="flex-grow: 1;">
+            <ui:VisualElement name="sell-items-header" style="flex-grow: 1; height: 30px; flex-direction: row; justify-content: space-between; -unity-font-style: normal; color: rgb(255, 255, 255);">
+                <ui:Label text="BUY ITEMS" name="buy-items-label" style="font-size: 25px; -unity-font-style: bold; -unity-text-align: middle-center; color: rgb(255, 192, 0);" />
+                <ui:Label text="(Y) Inventory" name="change-focus-label" style="-unity-font-style: bold;" />
+            </ui:VisualElement>
+            <ui:VisualElement name="item-details" class="item-details" style="flex-grow: 1;">
+                <ui:VisualElement name="detail-icon-container" class="detail-icon-container" style="flex-grow: 1;">
+                    <ui:VisualElement name="detail-icon" class="detail-icon" style="flex-grow: 1;" />
+                </ui:VisualElement>
+                <ui:VisualElement name="detail-text-container" class="detail-text-container" style="flex-grow: 1;">
+                    <ui:Label text="ITEM NAME" name="item-detail-title" class="item-detail-title" />
+                    <ui:Label text="weokfjewlfijewoifjweoifeowjfoiwejfjewjfoiwejfjewjfewoijfoiwejfojewoifewjfoiewjfiojewiofjewiofjioewjwef" name="item-detail-description" class="item-detail-description" />
+                    <ui:Label text="10 coins" name="item-cost" class="item-cost" />
+                </ui:VisualElement>
+            </ui:VisualElement>
+            <ui:VisualElement name="sell-item-list" class="sell-item-list" style="flex-grow: 1;">
+                <ui:Label text="Consumables" name="consumables-label" style="-unity-font-style: bold; color: rgb(0, 216, 255);" />
+                <ui:VisualElement name="consumables-sell-container" class="consumables-sell-container" />
+                <ui:Label text="Equipables" name="equipables-label" style="-unity-font-style: bold; color: rgb(0, 216, 255);" />
+                <ui:VisualElement name="sell-equip-items" class="sell-equip-items" style="flex-grow: 1;" />
+                <ui:Label text="Key Items" name="key-items-label" style="-unity-font-style: bold; color: rgb(0, 216, 255);" />
+                <ui:VisualElement name="sell-key-items-container" class="sell-key-items-container" style="flex-grow: 1;" />
+                <ui:VisualElement name="sell-item-selector" class="item-selector" style="max-height: none; -unity-text-outline-color: rgba(0, 0, 0, 0.5); -unity-text-outline-width: 11px; top: 33px; left: 0; display: flex;" />
+            </ui:VisualElement>
+            <ui:VisualElement name="store-dimmer" class="dimmer" style="display: none; bottom: 0; top: auto; height: 60%;" />
+        </ui:VisualElement>
+    </ui:VisualElement>
+    <ui:VisualElement name="full-screen-backup" style="flex-grow: 1; display: none;">
+        <ui:VisualElement name="inventory-container-backup" class="inventory-container" style="flex-grow: 1;">
+            <ui:VisualElement name="inventory-header" class="inventory-header" style="flex-grow: 1;">
+                <ui:VisualElement name="left-header" class="header-element" style="flex-grow: 1;">
+                    <ui:Label text="[] Use" name="use-label" />
+                    <ui:Label text="[] Sell" name="sell-label" />
+                </ui:VisualElement>
+                <ui:VisualElement name="right-header" class="header-element" style="flex-grow: 1; justify-content: flex-end;">
+                    <ui:Label text="[] Return" name="cancel-label" style="color: rgb(255, 148, 148);" />
+                </ui:VisualElement>
+            </ui:VisualElement>
+            <ui:VisualElement name="non-key-items" style="flex-grow: 1;">
+                <ui:VisualElement name="items-container" class="items-container">
+                    <ui:VisualElement name="item-visualizer" class="item-visualizer" style="flex-grow: 1;">
+                        <ui:VisualElement name="item-icon-container" class="item-icon-container" style="flex-grow: 1;">
+                            <ui:VisualElement name="item-icon" class="item-icon" style="flex-grow: 1; background-image: url(&quot;project://database/Assets/Sprites/ItemSprites/SpriteSheets/%231%20-%20Transparent%20Icons.png?fileID=5555359082901882236&amp;guid=d39300c9a63fa354e9440b1b7519d477&amp;type=3#1 - Transparent Icons_109&quot;);" />
+                            <ui:Label text="1" name="item-quantity" class="item-quantity" />
+                        </ui:VisualElement>
+                        <ui:Label text="Potion" name="item-name" class="item-name" />
+                    </ui:VisualElement>
+                    <ui:VisualElement name="item-visualizer" class="item-visualizer" style="flex-grow: 1;">
+                        <ui:VisualElement name="item-icon-container" class="item-icon-container" style="flex-grow: 1;">
+                            <ui:VisualElement name="item-icon" class="item-icon" style="flex-grow: 1; background-image: url(&quot;project://database/Assets/Sprites/ItemSprites/SpriteSheets/%231%20-%20Transparent%20Icons.png?fileID=5555359082901882236&amp;guid=d39300c9a63fa354e9440b1b7519d477&amp;type=3#1 - Transparent Icons_109&quot;);" />
+                            <ui:Label text="1" name="item-quantity" class="item-quantity" />
+                        </ui:VisualElement>
+                        <ui:Label text="Mid Potion" name="item-name" class="item-name" />
+                    </ui:VisualElement>
+                    <ui:VisualElement name="item-visualizer" class="item-visualizer" style="flex-grow: 1;">
+                        <ui:VisualElement name="item-icon-container" class="item-icon-container" style="flex-grow: 1;">
+                            <ui:VisualElement name="item-icon" class="item-icon" style="flex-grow: 1; background-image: url(&quot;project://database/Assets/Sprites/ItemSprites/SpriteSheets/%231%20-%20Transparent%20Icons.png?fileID=5555359082901882236&amp;guid=d39300c9a63fa354e9440b1b7519d477&amp;type=3#1 - Transparent Icons_109&quot;);" />
+                            <ui:Label text="x1" name="item-quantity" class="item-quantity" />
+                        </ui:VisualElement>
+                        <ui:Label text="Armor" name="item-name" class="item-name" />
+                    </ui:VisualElement>
+                    <ui:VisualElement name="item-visualizer" class="item-visualizer" style="flex-grow: 1;">
+                        <ui:VisualElement name="item-icon-container" class="item-icon-container" style="flex-grow: 1;">
+                            <ui:VisualElement name="item-icon" class="item-icon" style="flex-grow: 1; background-image: url(&quot;project://database/Assets/Sprites/ItemSprites/SpriteSheets/%231%20-%20Transparent%20Icons.png?fileID=5555359082901882236&amp;guid=d39300c9a63fa354e9440b1b7519d477&amp;type=3#1 - Transparent Icons_109&quot;);" />
+                            <ui:Label text="x1" name="item-quantity" class="item-quantity" />
+                        </ui:VisualElement>
+                        <ui:Label text="Armor" name="item-name" class="item-name" />
+                    </ui:VisualElement>
+                    <ui:VisualElement name="item-visualizer" class="item-visualizer" style="flex-grow: 1;">
+                        <ui:VisualElement name="item-icon-container" class="item-icon-container" style="flex-grow: 1;">
+                            <ui:VisualElement name="item-icon" class="item-icon" style="flex-grow: 1; background-image: url(&quot;project://database/Assets/Sprites/ItemSprites/SpriteSheets/%231%20-%20Transparent%20Icons.png?fileID=5555359082901882236&amp;guid=d39300c9a63fa354e9440b1b7519d477&amp;type=3#1 - Transparent Icons_109&quot;);" />
+                            <ui:Label text="x1" name="item-quantity" class="item-quantity" />
+                        </ui:VisualElement>
+                        <ui:Label text="Armor" name="item-name" class="item-name" />
+                    </ui:VisualElement>
+                    <ui:VisualElement name="item-visualizer" class="item-visualizer" style="flex-grow: 1;">
+                        <ui:VisualElement name="item-icon-container" class="item-icon-container" style="flex-grow: 1;">
+                            <ui:VisualElement name="item-icon" class="item-icon" style="flex-grow: 1; background-image: url(&quot;project://database/Assets/Sprites/ItemSprites/SpriteSheets/%231%20-%20Transparent%20Icons.png?fileID=5555359082901882236&amp;guid=d39300c9a63fa354e9440b1b7519d477&amp;type=3#1 - Transparent Icons_109&quot;);" />
+                            <ui:Label text="x1" name="item-quantity" class="item-quantity" />
+                        </ui:VisualElement>
+                        <ui:Label text="Armor" name="item-name" class="item-name" />
+                    </ui:VisualElement>
+                    <ui:VisualElement name="item-visualizer" class="item-visualizer" style="flex-grow: 1;">
+                        <ui:VisualElement name="item-icon-container" class="item-icon-container" style="flex-grow: 1;">
+                            <ui:VisualElement name="item-icon" class="item-icon" style="flex-grow: 1; background-image: url(&quot;project://database/Assets/Sprites/ItemSprites/SpriteSheets/%231%20-%20Transparent%20Icons.png?fileID=5555359082901882236&amp;guid=d39300c9a63fa354e9440b1b7519d477&amp;type=3#1 - Transparent Icons_109&quot;);" />
+                            <ui:Label text="x1" name="item-quantity" class="item-quantity" />
+                        </ui:VisualElement>
+                        <ui:Label text="Armor" name="item-name" class="item-name" />
+                    </ui:VisualElement>
+                    <ui:VisualElement name="item-visualizer" class="item-visualizer" style="flex-grow: 1;">
+                        <ui:VisualElement name="item-icon-container" class="item-icon-container" style="flex-grow: 1;">
+                            <ui:VisualElement name="item-icon" class="item-icon" style="flex-grow: 1; background-image: url(&quot;project://database/Assets/Sprites/ItemSprites/SpriteSheets/%231%20-%20Transparent%20Icons.png?fileID=5555359082901882236&amp;guid=d39300c9a63fa354e9440b1b7519d477&amp;type=3#1 - Transparent Icons_109&quot;);" />
+                            <ui:Label text="x1" name="item-quantity" class="item-quantity" />
+                        </ui:VisualElement>
+                        <ui:Label text="Armor" name="item-name" class="item-name" />
+                    </ui:VisualElement>
+                    <ui:VisualElement name="item-visualizer" class="item-visualizer" style="flex-grow: 1;">
+                        <ui:VisualElement name="item-icon-container" class="item-icon-container" style="flex-grow: 1;">
+                            <ui:VisualElement name="item-icon" class="item-icon" style="flex-grow: 1; background-image: url(&quot;project://database/Assets/Sprites/ItemSprites/SpriteSheets/%231%20-%20Transparent%20Icons.png?fileID=5555359082901882236&amp;guid=d39300c9a63fa354e9440b1b7519d477&amp;type=3#1 - Transparent Icons_109&quot;);" />
+                            <ui:Label text="x1" name="item-quantity" class="item-quantity" />
+                        </ui:VisualElement>
+                        <ui:Label text="Armor" name="item-name" class="item-name" />
+                    </ui:VisualElement>
+                    <ui:VisualElement name="item-selector" class="item-selector" style="max-height: none; -unity-text-outline-color: rgba(0, 0, 0, 0.5); -unity-text-outline-width: 11px;" />
+                </ui:VisualElement>
+                <ui:VisualElement name="equiped-items" class="equiped-items" style="flex-grow: 1;">
+                    <ui:VisualElement name="weapon-power" class="item-visualizer" style="flex-grow: 1;">
+                        <ui:VisualElement name="item-icon-container" class="item-icon-container" style="flex-grow: 1;">
+                            <ui:VisualElement name="item-icon" class="item-icon" style="flex-grow: 1; background-image: url(&quot;project://database/Assets/Sprites/ItemSprites/SpriteSheets/%231%20-%20Transparent%20Icons.png?fileID=-7296337056529428220&amp;guid=d39300c9a63fa354e9440b1b7519d477&amp;type=3#1 - Transparent Icons_77&quot;);" />
+                            <ui:Label text="+0" name="equiped-value" class="equiped-value" />
+                        </ui:VisualElement>
+                        <ui:Label text="DMG" name="item-name" class="item-name" style="bottom: 8px;" />
+                    </ui:VisualElement>
+                    <ui:VisualElement name="armor-power" class="item-visualizer" style="flex-grow: 1;">
+                        <ui:VisualElement name="item-icon-container" class="item-icon-container" style="flex-grow: 1;">
+                            <ui:VisualElement name="item-icon" class="item-icon" style="flex-grow: 1; background-image: url(&quot;project://database/Assets/Sprites/ItemSprites/SpriteSheets/%231%20-%20Transparent%20Icons.png?fileID=5555359082901882236&amp;guid=d39300c9a63fa354e9440b1b7519d477&amp;type=3#1 - Transparent Icons_109&quot;);" />
+                            <ui:Label text="+0" name="equiped-value" class="equiped-value" />
+                        </ui:VisualElement>
+                        <ui:Label text="DEF" name="item-name" class="item-name" style="bottom: 8px;" />
+                    </ui:VisualElement>
+                </ui:VisualElement>
+            </ui:VisualElement>
+            <ui:VisualElement name="key-items-container" class="key-items-container" style="flex-grow: 1;">
+                <ui:VisualElement name="coin-item-visualizer" class="item-visualizer" style="flex-grow: 1; margin-bottom: 0;">
+                    <ui:VisualElement name="item-icon-container" class="item-icon-container" style="flex-grow: 1;">
+                        <ui:VisualElement name="item-icon" class="item-icon" style="flex-grow: 1; background-image: url(&quot;project://database/Assets/Sprites/ItemSprites/SpriteSheets/%231%20-%20Transparent%20Icons.png?fileID=-3943828925128700860&amp;guid=d39300c9a63fa354e9440b1b7519d477&amp;type=3#1 - Transparent Icons_188&quot;);" />
+                        <ui:Label text="0" name="coin-quantity" class="item-quantity" style="top: 20px; right: 0; font-size: 22px; -unity-text-outline-width: 0.5px; -unity-font-definition: url(&quot;project://database/Library/unity%20default%20resources?fileID=10102&amp;guid=0000000000000000e000000000000000&amp;type=0#LegacyRuntime&quot;);" />
+                    </ui:VisualElement>
+                </ui:VisualElement>
+                <ui:VisualElement name="key-item" class="item-visualizer" style="flex-grow: 1;">
+                    <ui:VisualElement name="item-icon-container" class="item-icon-container" style="flex-grow: 1;">
+                        <ui:VisualElement name="item-icon" class="item-icon" style="flex-grow: 1; background-image: url(&quot;project://database/Assets/Sprites/ItemSprites/SpriteSheets/%231%20-%20Transparent%20Icons.png?fileID=2774649560465684364&amp;guid=d39300c9a63fa354e9440b1b7519d477&amp;type=3#1 - Transparent Icons_209&quot;);" />
+                    </ui:VisualElement>
+                </ui:VisualElement>
+                <ui:VisualElement name="key-item" class="item-visualizer" style="flex-grow: 1;">
+                    <ui:VisualElement name="item-icon-container" class="item-icon-container" style="flex-grow: 1;">
+                        <ui:VisualElement name="item-icon" class="item-icon" style="flex-grow: 1; background-image: url(&quot;project://database/Assets/Sprites/ItemSprites/SpriteSheets/%231%20-%20Transparent%20Icons.png?fileID=-6994427597859844246&amp;guid=d39300c9a63fa354e9440b1b7519d477&amp;type=3#1 - Transparent Icons_271&quot;);" />
+                    </ui:VisualElement>
+                </ui:VisualElement>
+            </ui:VisualElement>
+            <ui:VisualElement name="inventory-dimmer" class="dimmer" style="display: none;" />
+        </ui:VisualElement>
+        <ui:VisualElement name="store-container-backup" class="store-container" style="flex-grow: 1;">
+            <ui:VisualElement name="sell-items-header" style="flex-grow: 1; height: 30px; flex-direction: row; justify-content: space-between; -unity-font-style: normal; color: rgb(255, 255, 255);">
+                <ui:Label text="BUY ITEMS" name="buy-items-label" style="font-size: 25px; -unity-font-style: bold; -unity-text-align: middle-center; color: rgb(255, 192, 0);" />
+                <ui:Label text="(Y) Inventory" name="change-focus-label" style="-unity-font-style: bold;" />
+            </ui:VisualElement>
+            <ui:VisualElement name="item-details" class="item-details" style="flex-grow: 1;">
+                <ui:VisualElement name="detail-icon-container" class="detail-icon-container" style="flex-grow: 1;">
+                    <ui:VisualElement name="detail-icon" class="detail-icon" style="flex-grow: 1; background-image: url(&quot;project://database/Assets/Sprites/ItemSprites/SpriteSheets/%231%20-%20Transparent%20Icons.png?fileID=1018383391595562092&amp;guid=d39300c9a63fa354e9440b1b7519d477&amp;type=3#1 - Transparent Icons_130&quot;);" />
+                </ui:VisualElement>
+                <ui:VisualElement name="detail-text-container" class="detail-text-container" style="flex-grow: 1;">
+                    <ui:Label text="ITEM NAME" name="item-detail-title" class="item-detail-title" />
+                    <ui:Label text="Description of the item goes here efewf wefwefw efewfwe fwefwe ewf" name="item-detail-description" class="item-detail-description" />
+                    <ui:Label text="10 coins" name="item-cost" class="item-cost" />
+                </ui:VisualElement>
+            </ui:VisualElement>
+            <ui:VisualElement name="sell-item-list" class="sell-item-list" style="flex-grow: 1;">
+                <ui:Label text="Consumables" name="consumables-label" style="-unity-font-style: bold; color: rgb(0, 216, 255);" />
+                <ui:VisualElement name="consumables-sell-container" class="consumables-sell-container">
+                    <ui:VisualElement name="sell-consumables-visualizer" class="sell-consumables-visualizer" style="flex-grow: 1;">
+                        <ui:VisualElement name="item-icon-container" class="item-icon-container" style="flex-grow: 1;">
+                            <ui:VisualElement name="item-icon" class="item-icon" style="flex-grow: 1; background-image: url(&quot;project://database/Assets/Sprites/ItemSprites/SpriteSheets/%231%20-%20Transparent%20Icons.png?fileID=1018383391595562092&amp;guid=d39300c9a63fa354e9440b1b7519d477&amp;type=3#1 - Transparent Icons_130&quot;);" />
+                            <ui:Label text="1" name="item-quantity" class="item-quantity" />
+                        </ui:VisualElement>
+                        <ui:Label text="Mid Potion" name="item-name" class="item-name" style="padding-top: 0; padding-bottom: 0;" />
+                    </ui:VisualElement>
+                    <ui:VisualElement name="sell-consumables-visualizer" class="sell-consumables-visualizer" style="flex-grow: 1;">
+                        <ui:VisualElement name="item-icon-container" class="item-icon-container" style="flex-grow: 1;">
+                            <ui:VisualElement name="item-icon" class="item-icon" style="flex-grow: 1; background-image: url(&quot;project://database/Assets/Sprites/ItemSprites/SpriteSheets/%231%20-%20Transparent%20Icons.png?fileID=1018383391595562092&amp;guid=d39300c9a63fa354e9440b1b7519d477&amp;type=3#1 - Transparent Icons_130&quot;);" />
+                            <ui:Label text="1" name="item-quantity" class="item-quantity" />
+                        </ui:VisualElement>
+                        <ui:Label text="Mid Potion" name="item-name" class="item-name" style="padding-top: 0; padding-bottom: 0;" />
+                    </ui:VisualElement>
+                    <ui:VisualElement name="sell-consumables-visualizer" class="sell-consumables-visualizer" style="flex-grow: 1;">
+                        <ui:VisualElement name="item-icon-container" class="item-icon-container" style="flex-grow: 1;">
+                            <ui:VisualElement name="item-icon" class="item-icon" style="flex-grow: 1; background-image: url(&quot;project://database/Assets/Sprites/ItemSprites/SpriteSheets/%231%20-%20Transparent%20Icons.png?fileID=1018383391595562092&amp;guid=d39300c9a63fa354e9440b1b7519d477&amp;type=3#1 - Transparent Icons_130&quot;);" />
+                            <ui:Label text="1" name="item-quantity" class="item-quantity" />
+                        </ui:VisualElement>
+                        <ui:Label text="Mid Potion" name="item-name" class="item-name" style="padding-top: 0; padding-bottom: 0;" />
+                    </ui:VisualElement>
+                </ui:VisualElement>
+                <ui:Label text="Equipables" name="equipables-label" style="-unity-font-style: bold; color: rgb(0, 216, 255);" />
+                <ui:VisualElement name="sell-equip-items" class="sell-equip-items" style="flex-grow: 1;">
+                    <ui:VisualElement name="weapon-power" class="item-visualizer" style="flex-grow: 1;">
+                        <ui:VisualElement name="item-icon-container" class="item-icon-container" style="flex-grow: 1;">
+                            <ui:VisualElement name="item-icon" class="item-icon" style="flex-grow: 1; background-image: url(&quot;project://database/Assets/Sprites/ItemSprites/SpriteSheets/%231%20-%20Transparent%20Icons.png?fileID=-7296337056529428220&amp;guid=d39300c9a63fa354e9440b1b7519d477&amp;type=3#1 - Transparent Icons_77&quot;);" />
+                            <ui:Label text="+0" name="equiped-value" class="equiped-value" />
+                            <ui:Label text="1" name="item-quantity" class="item-quantity" />
+                        </ui:VisualElement>
+                        <ui:Label text="DMG" name="item-name" class="item-name" style="bottom: -25px;" />
+                    </ui:VisualElement>
+                    <ui:VisualElement name="armor-power" class="item-visualizer" style="flex-grow: 1;">
+                        <ui:VisualElement name="item-icon-container" class="item-icon-container" style="flex-grow: 1;">
+                            <ui:VisualElement name="item-icon" class="item-icon" style="flex-grow: 1; background-image: url(&quot;project://database/Assets/Sprites/ItemSprites/SpriteSheets/%231%20-%20Transparent%20Icons.png?fileID=5555359082901882236&amp;guid=d39300c9a63fa354e9440b1b7519d477&amp;type=3#1 - Transparent Icons_109&quot;);" />
+                            <ui:Label text="+0" name="equiped-value" class="equiped-value" />
+                            <ui:Label text="1" name="item-quantity" class="item-quantity" />
+                        </ui:VisualElement>
+                        <ui:Label text="DEF" name="item-name" class="item-name" style="bottom: -25px;" />
+                    </ui:VisualElement>
+                </ui:VisualElement>
+                <ui:Label text="Key Items" name="key-items-label" style="-unity-font-style: bold; color: rgb(0, 216, 255);" />
+                <ui:VisualElement name="sell-key-items-container" class="sell-key-items-container" style="flex-grow: 1;">
+                    <ui:VisualElement name="key-item" class="item-visualizer" style="flex-grow: 1;">
+                        <ui:VisualElement name="item-icon-container" class="item-icon-container" style="flex-grow: 1;">
+                            <ui:VisualElement name="item-icon" class="item-icon" style="flex-grow: 1; background-image: url(&quot;project://database/Assets/Sprites/ItemSprites/SpriteSheets/%231%20-%20Transparent%20Icons.png?fileID=2774649560465684364&amp;guid=d39300c9a63fa354e9440b1b7519d477&amp;type=3#1 - Transparent Icons_209&quot;);" />
+                        </ui:VisualElement>
+                    </ui:VisualElement>
+                    <ui:VisualElement name="key-item" class="item-visualizer" style="flex-grow: 1;">
+                        <ui:VisualElement name="item-icon-container" class="item-icon-container" style="flex-grow: 1;">
+                            <ui:VisualElement name="item-icon" class="item-icon" style="flex-grow: 1; background-image: url(&quot;project://database/Assets/Sprites/ItemSprites/SpriteSheets/%231%20-%20Transparent%20Icons.png?fileID=-6994427597859844246&amp;guid=d39300c9a63fa354e9440b1b7519d477&amp;type=3#1 - Transparent Icons_271&quot;);" />
+                        </ui:VisualElement>
+                    </ui:VisualElement>
+                </ui:VisualElement>
+                <ui:VisualElement name="sell-item-selector" class="item-selector" style="max-height: none; -unity-text-outline-color: rgba(0, 0, 0, 0.5); -unity-text-outline-width: 11px; top: 33px; left: 0; display: flex;" />
+            </ui:VisualElement>
+            <ui:VisualElement name="store-dimmer" class="dimmer" style="display: none; bottom: 0; top: auto; height: 60%;" />
+        </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>

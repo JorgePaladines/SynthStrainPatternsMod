@@ -1,0 +1,17 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 588e018d7a90a7846acf7a85f4a59576, type: 3}
+  m_Name: PortalScientist
+  m_EditorClassIdentifier: 
+  characterName: Roger
+  portrait: {fileID: 1477031649, guid: 9068e85fb3e0d954e96e2ad200c539f6, type: 3}
+  nameColor: {r: 0.27358478, g: 0.504053, b: 1, a: 1}

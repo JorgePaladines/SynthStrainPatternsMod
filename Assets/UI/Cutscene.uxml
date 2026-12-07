@@ -1,0 +1,23 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" editor-extension-mode="False">
+    <Style src="project://database/Assets/UI/Cutscene.uss?fileID=7433441132597879392&amp;guid=6b8c950a55d906d419ed510bf002b218&amp;type=3#Cutscene" />
+    <ui:VisualElement name="root-container" class="root-container" style="flex-grow: 1;">
+        <ui:VisualElement name="screenshot-container-1" class="screenshot-container" style="flex-grow: 1; position: absolute;">
+            <ui:VisualElement name="cutscene-picture" class="cutscene-picture" style="flex-grow: 1;" />
+        </ui:VisualElement>
+        <ui:VisualElement name="screenshot-container-2" class="screenshot-container" style="flex-grow: 1; position: absolute;">
+            <ui:VisualElement name="cutscene-picture" class="cutscene-picture" style="flex-grow: 1;" />
+        </ui:VisualElement>
+        <ui:VisualElement name="text-container-1" class="text-container" style="flex-grow: 1; height: 265px; position: absolute; bottom: 0; width: 100%;">
+            <ui:VisualElement name="bg-outer" class="text-container-bg-outer" />
+            <ui:VisualElement name="bg-middle" class="text-container-bg-middle" />
+            <ui:VisualElement name="bg-inner" class="text-container-bg-inner" />
+            <ui:Label name="cutscene-text" class="cutscene-text" style="width: 1270px; height: 165px;" />
+        </ui:VisualElement>
+        <ui:VisualElement name="text-container-2" class="text-container" style="flex-grow: 1; height: 265px; position: absolute; bottom: 0; width: 100%; display: flex;">
+            <ui:VisualElement name="bg-outer" class="text-container-bg-outer" />
+            <ui:VisualElement name="bg-middle" class="text-container-bg-middle" />
+            <ui:VisualElement name="bg-inner" class="text-container-bg-inner" />
+            <ui:Label name="cutscene-text" class="cutscene-text" style="width: 1270px; height: 165px;" />
+        </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>

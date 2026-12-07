@@ -1,0 +1,32 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5ca79af2945c295408d69c1f7d7e1021, type: 3}
+  m_Name: Main Store
+  m_EditorClassIdentifier: 
+  storeName: Test Store
+  consumables:
+  - itemData: {fileID: 11400000, guid: 714ae38a49b150249b443d0a90b902c2, type: 2}
+    stock: -1
+  - itemData: {fileID: 11400000, guid: 7cee0ad1da0ddca4d842f03a77c6498a, type: 2}
+    stock: -1
+  - itemData: {fileID: 11400000, guid: 960099bbd8402ab43a5958ab4f8f0bff, type: 2}
+    stock: -1
+  equipment:
+  - itemData: {fileID: 11400000, guid: 17dbba932a591d04b9d17815bc4ff715, type: 2}
+    stock: -1
+  - itemData: {fileID: 11400000, guid: 98a2445eb5d82114a9b618a424bb0a87, type: 2}
+    stock: -1
+  - itemData: {fileID: 11400000, guid: 185bfb2a8d701d9428fbd4c149dcc06e, type: 2}
+    stock: -1
+  keyItems:
+  - itemData: {fileID: 11400000, guid: 75aa0db68f8425447a5f2fd9c055467d, type: 2}
+    stock: -1

@@ -1,0 +1,24 @@
+# C# project intermediates
+bin/
+obj/
+.vs/
+
+# Unity generated folders
+Build/
+Builds/
+Library/
+Logs/
+Obj/
+Temp/
+UserSettings/
+
+# Unity generated files
+.vs/
+.vscode/
+*.pidb
+*.user
+*.suo
+*.sln
+*.csproj
+*.unityproj
+*.DS_Store

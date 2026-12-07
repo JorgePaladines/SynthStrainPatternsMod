@@ -1,0 +1,54 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6a0b7da7968c1d84aa2d5d05f7cba7f8, type: 3}
+  m_Name: PortalScientistDialogue
+  m_EditorClassIdentifier: 
+  lines:
+  - text: What actually happens when someone uses the portals?
+    speaker: {fileID: 11400000, guid: 9a17f7fc97266cf4fad610417b816b32, type: 2}
+    speakerSide: 0
+    displayDuration: 0
+  - text: You just get teleported to the destination assigned to it.
+    speaker: {fileID: 11400000, guid: d27dd8a4f047e764781a76e65dba5023, type: 2}
+    speakerSide: 1
+    displayDuration: 0
+  - text: Harnessing the corruption allowed us to use this energy and make such enourmous
+      technological advances!
+    speaker: {fileID: 11400000, guid: d27dd8a4f047e764781a76e65dba5023, type: 2}
+    speakerSide: 1
+    displayDuration: 0
+  - text: No, I mean, what happens to my body?
+    speaker: {fileID: 11400000, guid: 9a17f7fc97266cf4fad610417b816b32, type: 2}
+    speakerSide: 0
+    displayDuration: 0
+  - text: Oh, it gets destroyed and rebuilt again at the other side of the portal.
+    speaker: {fileID: 11400000, guid: d27dd8a4f047e764781a76e65dba5023, type: 2}
+    speakerSide: 1
+    displayDuration: 0
+  - text: ... ... ...
+    speaker: {fileID: 11400000, guid: 9a17f7fc97266cf4fad610417b816b32, type: 2}
+    speakerSide: 0
+    displayDuration: 0
+  - text: What?
+    speaker: {fileID: 11400000, guid: d27dd8a4f047e764781a76e65dba5023, type: 2}
+    speakerSide: 1
+    displayDuration: 0
+  - text: You say it with such a straight face...
+    speaker: {fileID: 11400000, guid: 9a17f7fc97266cf4fad610417b816b32, type: 2}
+    speakerSide: 0
+    displayDuration: 0
+  - text: 'Oh...!
+
+      Sorry, I didn''t mean to say it like that.'
+    speaker: {fileID: 11400000, guid: d27dd8a4f047e764781a76e65dba5023, type: 2}
+    speakerSide: 1
+    displayDuration: 0

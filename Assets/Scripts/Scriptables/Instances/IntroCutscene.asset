@@ -1,0 +1,137 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 93264f68957880d42853d8d3963a9e86, type: 3}
+  m_Name: IntroCutscene
+  m_EditorClassIdentifier: 
+  cutsceneEntries:
+  - text: I've always considered myself a failure...
+    image: {fileID: -2720922381176439266, guid: 640c5e2b24d86da4592672f92a6803c0, type: 3}
+    audioClip: {fileID: 8300000, guid: 32a27dc416be89740a66457b6c73f33c, type: 3}
+  - text: 'I grew up in an abusive household.
+
+      With an abusive father and a
+      neglectful mother.'
+    image: {fileID: 968325637506912647, guid: fc50df08ae5d7d04d94cea915a6a948a, type: 3}
+    audioClip: {fileID: 8300000, guid: 2d4f1b326a4e6cd4e891fe8eb64ff207, type: 3}
+  - text: They always told me how useless of a person I was.
+    image: {fileID: 968325637506912647, guid: fc50df08ae5d7d04d94cea915a6a948a, type: 3}
+    audioClip: {fileID: 8300000, guid: a49e9aa40542a65449dec33128e7cf61, type: 3}
+  - text: 'I figured they were always right.
+
+      Since after high school, I got
+      rejected from every job and college application.'
+    image: {fileID: 8347948196976620590, guid: b884db3c504de7048b2206cb56ca6e78, type: 3}
+    audioClip: {fileID: 8300000, guid: b986ce37c87da434dbce71cbe7e45c94, type: 3}
+  - text: Even though I had a boyfriend, no one ever approved of him. I used to defend
+      him all the time.
+    image: {fileID: 4150224810265358697, guid: a3bbbe6c99c9edb4595c1b8232a8e21c, type: 3}
+    audioClip: {fileID: 8300000, guid: a6575f07c5865714d8024656db93e1f8, type: 3}
+  - text: It cost me a lot of valuable friendships...
+    image: {fileID: 4150224810265358697, guid: a3bbbe6c99c9edb4595c1b8232a8e21c, type: 3}
+    audioClip: {fileID: 8300000, guid: d0b22c9cd40ad1848975c291039b0354, type: 3}
+  - text: At the end... they were always right about him.
+    image: {fileID: -4833368772196673189, guid: 24ca6a40b50bfd34593238f6fbc5420e, type: 3}
+    audioClip: {fileID: 8300000, guid: 33d9c5ef66470e84a834a537508717a7, type: 3}
+  - text: Just another reason for me to feel like a failure.
+    image: {fileID: -4833368772196673189, guid: 24ca6a40b50bfd34593238f6fbc5420e, type: 3}
+    audioClip: {fileID: 8300000, guid: 5324aa7a115d5614485ef66c7cd112d2, type: 3}
+  - text: 'Everything was falling apart.
+
+      My life was a mess... I was a mess.'
+    image: {fileID: -7863950315462621043, guid: 0aab2dcb609c6c241ade56b5578d42b3, type: 3}
+    audioClip: {fileID: 8300000, guid: 096d2070dee953248abae95f864cd37f, type: 3}
+  - text: What if I just... ended it all? There was no life worth fighting for anymore.
+    image: {fileID: -7863950315462621043, guid: 0aab2dcb609c6c241ade56b5578d42b3, type: 3}
+    audioClip: {fileID: 8300000, guid: 5d9eaf13dacf2764798b87d3fd479dad, type: 3}
+  - text: And then I saw it.
+    image: {fileID: -2720922381176439266, guid: 640c5e2b24d86da4592672f92a6803c0, type: 3}
+    audioClip: {fileID: 8300000, guid: 8e453236a1973f24d9b04e653f844b49, type: 3}
+  - text: As if it was destiny, I saw an advertisement about a group of scientists
+      looking for volunteers.
+    image: {fileID: -7625460447052917895, guid: c24de6e8ef688fb4486bf71a7d46788c, type: 3}
+    audioClip: {fileID: 8300000, guid: c99708d93dfc16a44851fcd4b79f4d72, type: 3}
+  - text: 'A dangerous experiment. With a 50% chance of survival.
+
+      Where I
+      would be subjected to an infusion of an altered substance from a corrupted
+      source that at the time, I didn''t quite understand.'
+    image: {fileID: -2920057938300311506, guid: 6b6bd81aff9b92d45822ad358b8b296a, type: 3}
+    audioClip: {fileID: 8300000, guid: bf41333e10210304ebd76dc63f70dba2, type: 3}
+  - text: If I took the risk, either my life would end, or it could be the beginning
+      of a completely new one.
+    image: {fileID: -2920057938300311506, guid: 6b6bd81aff9b92d45822ad358b8b296a, type: 3}
+    audioClip: {fileID: 8300000, guid: bbef07c903973624f96a8dc85a7e007b, type: 3}
+  - text: So I did it...
+    image: {fileID: -2720922381176439266, guid: 640c5e2b24d86da4592672f92a6803c0, type: 3}
+    audioClip: {fileID: 8300000, guid: bc5598e229c0b1f44ae9157a59e77e1e, type: 3}
+  - text: I never told anyone about it. I just contacted them, and before I knew
+      it, it was already happening.
+    image: {fileID: -9068067857717783971, guid: 6235edfcbb6ed5b42bcd6ec1706db393, type: 3}
+    audioClip: {fileID: 8300000, guid: 13e849d2aa7753549b1e4fbb0a979820, type: 3}
+  - text: Despite everything, I felt very insecure about doing it. But there was
+      no turning back now.
+    image: {fileID: 8646914292308717477, guid: 4a7bb37e18d32ec4fa471d54b3f7c81f, type: 3}
+    audioClip: {fileID: 8300000, guid: ba1c4c786cbab16418da38536c5fdb87, type: 3}
+  - text: I got into the pod, closed my eyes, and waited for whatever fate had in
+      store for me.
+    image: {fileID: 6460568964813530203, guid: 57a26ca6e3f640a488a42a8e93f70c77, type: 3}
+    audioClip: {fileID: 8300000, guid: 904d56c7ff051ef4b9216171f64e6dcb, type: 3}
+  - text: It was a success!
+    image: {fileID: -2720922381176439266, guid: 640c5e2b24d86da4592672f92a6803c0, type: 3}
+    audioClip: {fileID: 8300000, guid: c49c151c4ab93294fa65a17c5d2aeb7b, type: 3}
+  - text: My body changed completely. I became white as a ghost, completely unrecognizable
+      from my past self.
+    image: {fileID: 4902439757343787959, guid: ef38311884ca7b64a98610bdeec6b476, type: 3}
+    audioClip: {fileID: 8300000, guid: 751181005bbb1ad49bb3647a53d7e90e, type: 3}
+  - text: The scientists said that out of all the test subjects, I was the most compatible
+      one.
+    image: {fileID: 4902439757343787959, guid: ef38311884ca7b64a98610bdeec6b476, type: 3}
+    audioClip: {fileID: 8300000, guid: ef68fdddc59ce164c876ebc03fb9c9d9, type: 3}
+  - text: They gave me my weapon, already infused with the same substance that mutated
+      me.
+    image: {fileID: 6169130553497358280, guid: 7d845c51bfafa9843a8df9be49223122, type: 3}
+    audioClip: {fileID: 8300000, guid: d7f781d0361216f4f98f2d9dcd749196, type: 3}
+  - text: It didn't take me long to accept this change, and I felt determined to
+      do whatever was asked of me.
+    image: {fileID: -7560236345044456805, guid: f94f410da0c0b544da7bbe8201c6ac0c, type: 3}
+    audioClip: {fileID: 8300000, guid: 60b74cdca88f6274db05a1c1e71b7f8b, type: 3}
+  - text: That's how I was trained, I learned to control my power.
+    image: {fileID: 2097675679180464438, guid: d0057a83ae641264da4f78af77ea2dd8, type: 3}
+    audioClip: {fileID: 8300000, guid: 6c359a0a8b6e1e54699fe06fa86104ed, type: 3}
+  - text: 'I''m still not the best I can be, but I have my quirky ways of concentrating
+      on my missions.
+
+      One of them is listening to music while fighting.'
+    image: {fileID: 2097675679180464438, guid: d0057a83ae641264da4f78af77ea2dd8, type: 3}
+    audioClip: {fileID: 8300000, guid: 0df6064b053a5b64daafd8c42017cb4b, type: 3}
+  - text: Sometimes... I think about my past life, and what could have been if I
+      stayed there.
+    image: {fileID: -4067106779129171547, guid: 371ab4551df080c49accef35c387a596, type: 3}
+    audioClip: {fileID: 8300000, guid: e3d29e883f3fca14399b6f1646b9a695, type: 3}
+  - text: But that's in the past now. I really don't want to hear from any of them
+      ever again.
+    image: {fileID: -4067106779129171547, guid: 371ab4551df080c49accef35c387a596, type: 3}
+    audioClip: {fileID: 8300000, guid: 4fa37ea453df73c4c8756e40ec32c4ad, type: 3}
+  - text: I have a new purpose. Or rather... I finally have one.
+    image: {fileID: -6136979972084702809, guid: 501621ed586769e4d90fcccbed5ca177, type: 3}
+    audioClip: {fileID: 8300000, guid: 0a1f76ec44dbfad40b0869d8ea412a98, type: 3}
+  - text: I must stop the corruption that spreads through our forests, devastating
+      everything in its path.
+    image: {fileID: -6136979972084702809, guid: 501621ed586769e4d90fcccbed5ca177, type: 3}
+    audioClip: {fileID: 8300000, guid: a4a080b747582c64fa7e2ca32b206440, type: 3}
+  - text: Everything I suffered in my past has given me the opportunity to be part
+      of this.
+    image: {fileID: 8270287306146396527, guid: 123ef1c098bafdc4c91996966f384c08, type: 3}
+    audioClip: {fileID: 8300000, guid: ca106db49dcdf394a908cdbe4831c7d0, type: 3}
+  - text: And I'm going to make sure I fulfill this purpose.
+    image: {fileID: 8270287306146396527, guid: 123ef1c098bafdc4c91996966f384c08, type: 3}
+    audioClip: {fileID: 8300000, guid: 0fd0977b92825b9409a5e12880bf966e, type: 3}

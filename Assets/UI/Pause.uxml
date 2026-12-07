@@ -1,0 +1,16 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" editor-extension-mode="False">
+    <Style src="project://database/Assets/UI/Pause.uss?fileID=7433441132597879392&amp;guid=82f86e08602256e488b6b379500481f2&amp;type=3#Pause" />
+    <ui:VisualElement name="root-container" class="background" style="flex-grow: 1;">
+        <ui:VisualElement name="menu-panel" class="menu-panel" style="flex-grow: 1;">
+            <ui:Button name="resume" class="menu-button selected menu-button-hovered">
+                <ui:Label text="RESUME" class="button-label button-label-hovered" />
+            </ui:Button>
+            <ui:Button name="restart" class="menu-button menu-button-not-selected">
+                <ui:Label text="RESTART" class="button-label button-label-not-selected" />
+            </ui:Button>
+            <ui:Button name="main-menu-return" class="menu-button menu-button-not-selected">
+                <ui:Label text="MAIN MENU" class="button-label button-label-not-selected" />
+            </ui:Button>
+        </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>

@@ -1,0 +1,41 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6a0b7da7968c1d84aa2d5d05f7cba7f8, type: 3}
+  m_Name: PortalDialogue
+  m_EditorClassIdentifier: 
+  lines:
+  - text: Where do all these portals take me?
+    speaker: {fileID: 11400000, guid: 9a17f7fc97266cf4fad610417b816b32, type: 2}
+    speakerSide: 0
+    displayDuration: 0
+  - text: The red one will take you to the Sunset Fields, which is a tutorial level.
+    speaker: {fileID: 11400000, guid: d27dd8a4f047e764781a76e65dba5023, type: 2}
+    speakerSide: 1
+    displayDuration: 0
+  - text: 'The blue one will take you straight to a corrupted cave.
+
+      Be careful,
+      without a special shield, you cannot pass.'
+    speaker: {fileID: 11400000, guid: d27dd8a4f047e764781a76e65dba5023, type: 2}
+    speakerSide: 1
+    displayDuration: 0
+  - text: 'The cyan one will take you to the training room.
+
+      Feel free to go
+      while not on a mission.'
+    speaker: {fileID: 11400000, guid: d27dd8a4f047e764781a76e65dba5023, type: 2}
+    speakerSide: 1
+    displayDuration: 0
+  - text: Thanks, Roger.
+    speaker: {fileID: 11400000, guid: 9a17f7fc97266cf4fad610417b816b32, type: 2}
+    speakerSide: 0
+    displayDuration: 0

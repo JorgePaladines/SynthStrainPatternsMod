@@ -1,0 +1,41 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6a0b7da7968c1d84aa2d5d05f7cba7f8, type: 3}
+  m_Name: CorruptionDialogue
+  m_EditorClassIdentifier: 
+  lines:
+  - text: The corruption is too strong, I can't get past.
+    speaker: {fileID: 11400000, guid: 9a17f7fc97266cf4fad610417b816b32, type: 2}
+    speakerSide: 0
+    displayDuration: 0
+  - text: Ah! You must use our new Protection Shield available at the server at the
+      end of the room.
+    speaker: {fileID: 11400000, guid: 77524b6915d88e649b7445d50bc8292b, type: 2}
+    speakerSide: 1
+    displayDuration: 0
+  - text: Though, we used to have another one before. Maybe it got lost at the place
+      of your last mission.
+    speaker: {fileID: 11400000, guid: 77524b6915d88e649b7445d50bc8292b, type: 2}
+    speakerSide: 1
+    displayDuration: 0
+  - text: So I either buy the new one or search for the old one.
+    speaker: {fileID: 11400000, guid: 9a17f7fc97266cf4fad610417b816b32, type: 2}
+    speakerSide: 0
+    displayDuration: 0
+  - text: Yes, precisely.
+    speaker: {fileID: 11400000, guid: 77524b6915d88e649b7445d50bc8292b, type: 2}
+    speakerSide: 1
+    displayDuration: 0
+  - text: Got it
+    speaker: {fileID: 11400000, guid: 9a17f7fc97266cf4fad610417b816b32, type: 2}
+    speakerSide: 0
+    displayDuration: 0

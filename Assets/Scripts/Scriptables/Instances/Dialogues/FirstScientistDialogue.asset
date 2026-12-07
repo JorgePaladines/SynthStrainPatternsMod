@@ -1,0 +1,61 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6a0b7da7968c1d84aa2d5d05f7cba7f8, type: 3}
+  m_Name: FirstScientistDialogue
+  m_EditorClassIdentifier: 
+  lines:
+  - text: Great work out there! Looks like you are finally getting used to your new
+      body.
+    speaker: {fileID: 11400000, guid: 77524b6915d88e649b7445d50bc8292b, type: 2}
+    speakerSide: 1
+    displayDuration: 0
+  - text: 'Thanks Doctor...
+
+      How far along are you to discover the source of
+      the corruption?'
+    speaker: {fileID: 11400000, guid: 9a17f7fc97266cf4fad610417b816b32, type: 2}
+    speakerSide: 0
+    displayDuration: 0
+  - text: Well, we were able to determine that it came from space, but we are still
+      researching how to stop it.
+    speaker: {fileID: 11400000, guid: 77524b6915d88e649b7445d50bc8292b, type: 2}
+    speakerSide: 1
+    displayDuration: 0
+  - text: I can get out there and gatter more resources for you if you want.
+    speaker: {fileID: 11400000, guid: 9a17f7fc97266cf4fad610417b816b32, type: 2}
+    speakerSide: 0
+    displayDuration: 0
+  - text: Absolutely! I was about to give you another task.
+    speaker: {fileID: 11400000, guid: 77524b6915d88e649b7445d50bc8292b, type: 2}
+    speakerSide: 1
+    displayDuration: 0
+  - text: We need to find a piece of the corruption crystals at the cave near the
+      impact zone.
+    speaker: {fileID: 11400000, guid: 77524b6915d88e649b7445d50bc8292b, type: 2}
+    speakerSide: 1
+    displayDuration: 0
+  - text: 'Got it.
+
+      I''ll get to it right away.'
+    speaker: {fileID: 11400000, guid: 9a17f7fc97266cf4fad610417b816b32, type: 2}
+    speakerSide: 0
+    displayDuration: 0
+  - text: Before you leave, remember that you can take anything you want from the
+      server at the end of the hall.
+    speaker: {fileID: 11400000, guid: 77524b6915d88e649b7445d50bc8292b, type: 2}
+    speakerSide: 1
+    displayDuration: 0
+  - text: Sorry for charging you for it, but the government still doesn't believe
+      in what we are doing so we are low on budget.
+    speaker: {fileID: 11400000, guid: 77524b6915d88e649b7445d50bc8292b, type: 2}
+    speakerSide: 1
+    displayDuration: 0

@@ -1,0 +1,22 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" editor-extension-mode="False">
+    <Style src="project://database/Assets/UI/Dialogue.uss?fileID=7433441132597879392&amp;guid=0fe7eaddc66402645b3bd7ed1bf43e58&amp;type=3#Dialogue" />
+    <ui:VisualElement name="dialogue-root" style="flex-grow: 1;">
+        <ui:VisualElement name="screen-dimmer" class="screen-dimmer" style="flex-grow: 1;" />
+        <ui:VisualElement name="dialogue-container" class="dialogue-container">
+            <ui:VisualElement name="portrait-space" class="portrait-space" style="flex-grow: 1;">
+                <ui:VisualElement name="portrait-container" class="portrait-container" style="flex-grow: 1;">
+                    <ui:VisualElement name="left-portrait" class="left-portrait" style="flex-grow: 1;" />
+                </ui:VisualElement>
+                <ui:VisualElement name="portrait-container" class="portrait-container" style="flex-grow: 1;">
+                    <ui:VisualElement name="right-portrait" class="right-portrait" style="flex-grow: 1;" />
+                </ui:VisualElement>
+            </ui:VisualElement>
+            <ui:VisualElement name="character-name-container" class="character-name-container">
+                <ui:Label text="Runner" name="character-name" class="character-name" />
+            </ui:VisualElement>
+            <ui:VisualElement name="dialogue-box-container" class="dialogue-box-container">
+                <ui:Label text="aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa" name="dialogue-text" class="dialogue-text" />
+            </ui:VisualElement>
+        </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>

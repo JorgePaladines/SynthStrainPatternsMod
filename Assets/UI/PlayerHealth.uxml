@@ -1,0 +1,8 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" editor-extension-mode="False">
+    <Style src="project://database/Assets/UI/PlayerHealth.uss?fileID=7433441132597879392&amp;guid=39d26a9309870d043b119a6a80bca837&amp;type=3#PlayerHealth" />
+    <ui:VisualElement name="player-health-bar-root" class="player-health-bar-root" style="flex-grow: 1;">
+        <ui:VisualElement name="player-health-bar-background" class="player-health-bar-background" style="flex-grow: 1;">
+            <ui:VisualElement name="player-health-bar-fill" class="player-health-bar-background player-health-bar-fill" style="flex-grow: 1;" />
+        </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>
